@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  사계절 창클린 공식 홈페이지 사이트맵
+  ※ 배포 후 https://cheonanhukema.github.io/changclean 을 실제 도메인으로 일괄 교체하세요.
+  ※ 향후 확장: 단지별 실측 리포트가 추가되면 아래 '[확장 예시]' 형식으로 <url>을 추가합니다.
+     예) /reports/pungse-hanyang-eco-2.html (천안 풍세 한양수자인 에코시티 2세대)
+         /reports/sinbang-hanra-vivaldi.html   (천안 신방 한라비발디)
+         /reports/cheongsu-hanyang-su-jain.html (천안 청수 한양수자인)
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://cheonanhukema.github.io/changclean/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://cheonanhukema.github.io/changclean/"/>
+  </url>
+  <!--
+  [확장 예시 — 단지별 실측 리포트 추가 시]
+  <url>
+    <loc>https://cheonanhukema.github.io/changclean/reports/pungse-hanyang-eco-2.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  -->
+</urlset>
